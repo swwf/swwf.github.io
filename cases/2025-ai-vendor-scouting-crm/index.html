@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>產業 AI 解決方案供應商盤點與訪談管理工作流｜董定融</title>
+<style>:root{--navy:#14365d;--ink:#1c2733;--sub:#5a6b7d;--line:#dde4ea}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--ink);background:#fff;line-height:1.8}
+.band{background:linear-gradient(135deg,#14365d,#1d4a7d);color:#fff;padding:26px 0}
+.wrap{max-width:860px;margin:0 auto;padding:0 26px}
+.band a{color:#cfe0f0;font-size:13px;text-decoration:none}
+.band h1{font-size:22px;margin-top:6px}
+.band .meta{font-size:13px;opacity:.9;margin-top:4px}
+.onesent{font-size:15.5px;color:var(--navy);font-weight:700;margin:22px 0 4px}
+h2{color:var(--navy);font-size:16.5px;margin:24px 0 8px;padding-bottom:4px;border-bottom:2px solid var(--navy);display:inline-block}
+p,li{font-size:14.5px}
+ul{margin:4px 0 4px 24px}
+li{margin:5px 0}
+code{background:#eef2f6;color:var(--navy);border-radius:3px;padding:0 7px;font-size:12.5px;font-family:Consolas,monospace}
+table{border-collapse:collapse;margin:10px 0;font-size:13.5px}
+th,td{border:1px solid var(--line);padding:6px 14px;text-align:left}
+th{background:#eef2f6;color:var(--navy)}
+figure{margin:14px 0}
+figure img{max-width:100%;border:1px solid var(--line);display:block}
+figcaption{font-size:12.5px;color:var(--sub);margin-top:5px}
+.diagram{border:1px solid var(--line);padding:10px;margin:10px 0;text-align:center}
+.diagram img{max-width:100%}
+.en{font-size:13px;color:var(--sub);font-style:italic;border-top:1px dashed var(--line);margin-top:20px;padding-top:10px}
+footer{margin:30px 0 40px;font-size:12.5px;color:var(--sub)}
+@media print{.band{-webkit-print-color-adjust:exact;print-color-adjust:exact}}</style></head><body>
+<div class="band"><div class="wrap"><a href="../../">← 返回作品集總覽</a><h1>產業 AI 解決方案供應商盤點與訪談管理工作流</h1>
+<div class="meta">2025｜客戶委託｜董定融</div></div></div>
+<div class="wrap">
+<p class="onesent"><b>一句話摘要</b>：把數百家展會 AI 新創收斂成可拍板的拜訪名單，並以 CRM 管理訪談到媒合全程。</p>
+<h2>問題背景</h2>
+<p>科研主管機關的產業推動計畫需要快速掌握國內 AI 解決方案供應商全貌，據以安排深度訪談與產業媒合。但國際新創展會的參展名錄動輒數百家、資訊散落在展會介紹、官網與公司登記資料之間——靠人工逐家整理，排不出有依據的拜訪優先序，訪談品質也難以一致。</p>
+<h2>我的角色</h2>
+<p>於產業科技智庫主責建置整條工作流：名單收斂方法、評估排序、訪談準備自動化與 CRM 資料模型由我一人設計實作；深度訪談與媒合洽談由計畫團隊協同進行。</p>
+<h2>做法</h2>
+<ul>
+<li><b>名單收斂先於深讀</b>：先以展會公開名錄與產業關鍵字篩出與目標應用相關的供應商，再投入深度分析——把有限的訪談人力集中在高價值對象上。</li>
+<li><b>公司背景蒐集自動化</b>：以公開的公司登記資料自動彙整資本額、投資背景、所在地與聯絡方式，直接產出單頁「訪談準備摘要」與洽談重點——現場時間花在關鍵問題，而非基本資訊確認。</li>
+<li><b>統計方法輔助分級</b>：對候選公司做資本額×公司年齡的聚類分析與投資關係網路分析，區分「成熟供應商」與「早期新創」，對應不同的洽談策略與合作模式。</li>
+<li><b>工具不鎖定的 AI 工作流</b>：同一條工作流先後跑在三代 AI 工具上（Gemini 起步、GPT 中繼、Claude 收斂）——方法沉澱在流程與資料模型裡，不綁定任何單一模型。</li>
+<li><b>ERD 先行的 CRM 設計</b>：先設計涵蓋單位、聯絡人、訪談紀錄、解決方案進度的關聯式資料模型，再落地為團隊知識庫，並以增量同步機制自動輸出報表供主管檢視——資料只維護一份，簡報與追蹤不再各自為政。</li>
+</ul>
+<h2>成果</h2>
+<ul>
+<li>建立單一供應商知識庫，貫通盤點、訪談準備、訪談紀錄與媒合進度追蹤。</li>
+<li>訪談前置作業由人工逐家查找改為自動產出單頁摘要與洽談重點。</li>
+</ul>
+<h2>技術棧</h2>
+<p><code>Python</code> <code>pandas</code> <code>scikit-learn</code> <code>Notion</code> <code>Google Sheets API</code> <code>ERD 資料建模</code></p>
+<h2>架構圖</h2>
+<div class="diagram"><img src="diagram.png" alt="架構圖"></div>
+<h2>關鍵數據</h2>
+<table>
+<tr><th>面向</th><th>之前</th><th>之後</th></tr>
+<tr><td>訪談前置準備</td><td>人工逐家查找、格式不一</td><td><b>自動產出單頁摘要</b></td></tr>
+<tr><td>名單排序依據</td><td>主觀印象</td><td><b>聚類分級＋洽談重點</b></td></tr>
+<tr><td>進度追蹤</td><td>分散於信件與簡報</td><td><b>單一知識庫＋自動報表</b></td></tr>
+</table>
+<p class="en">EN: Built an end-to-end vendor-scouting workflow for an industry think tank — from trade-show list triage and automated company profiling to an ERD-designed CRM with auto-synced reporting — turning hundreds of AI startups into a prioritized, interview-ready shortlist.</p>
+<footer>samuelwwf@gmail.com｜案例經去識別化審查</footer>
+</div></body></html>

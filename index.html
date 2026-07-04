@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>董定融｜資深數據／產業分析師</title>
+<style>
+  :root { --navy:#14365d; --navy2:#1d4a7d; --ink:#1c2733; --sub:#5a6b7d; --line:#dde4ea; --bg:#f6f8fa; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif; color:var(--ink); background:#fff; line-height:1.7; }
+  .wrap { max-width:1020px; margin:0 auto; padding:0 28px; }
+
+  /* Hero */
+  .hero { background:linear-gradient(135deg, var(--navy) 0%, var(--navy2) 100%); color:#fff; padding:52px 0 40px; }
+  .hero h1 { font-size:30px; font-weight:700; letter-spacing:1px; }
+  .hero .tagline { font-size:15.5px; opacity:.92; margin-top:10px; max-width:620px; }
+  .hero .pillars { margin-top:18px; }
+  .hero .pill { display:inline-block; border:1px solid rgba(255,255,255,.65); border-radius:3px; font-size:12.5px; padding:2px 12px; margin-right:10px; }
+  .hero .accent { display:inline-block; background:#fff; color:var(--navy); font-weight:700; border-radius:3px; font-size:12.5px; padding:2px 12px; }
+
+  h2.section { color:var(--navy); font-size:19px; margin:42px 0 4px; }
+  .section-sub { font-size:13px; color:var(--sub); margin-bottom:20px; }
+  h2.section::after { content:""; display:block; width:56px; height:3px; background:var(--navy); margin-top:6px; }
+
+  /* Case blocks */
+  .case { display:flex; gap:26px; align-items:flex-start; border:1px solid var(--line); padding:22px 24px; margin-bottom:20px; background:#fff; }
+  .case:nth-child(even of .case) { flex-direction:row-reverse; background:var(--bg); }
+  .case .visual { flex:0 0 46%; }
+  .case .visual img { width:100%; border:1px solid var(--line); display:block; }
+  .case .visual .cap { font-size:11.5px; color:var(--sub); margin-top:5px; }
+  .case .body { flex:1; }
+  .case h3 { color:var(--navy); font-size:16.5px; }
+  .case .meta { font-size:12px; color:var(--sub); margin:2px 0 10px; }
+  .case .rows p { font-size:13.5px; margin:5px 0; padding-left:50px; text-indent:-50px; }
+  .case .lbl { display:inline-block; width:42px; text-indent:0; color:var(--navy); font-weight:700; font-size:12px; margin-right:8px; }
+  .stack { margin-top:10px; }
+  .stack span { display:inline-block; background:#eef2f6; color:var(--navy); border-radius:3px; font-size:11.5px; padding:0 7px; margin:2px 4px 0 0; font-family:Consolas,monospace; }
+  .case:nth-child(even of .case) .stack span { background:#fff; }
+  .mocktag { display:inline-block; background:var(--navy); color:#fff; font-size:10.5px; border-radius:2px; padding:0 6px; margin-left:6px; vertical-align:1px; }
+  .flow-svg { width:100%; height:auto; border:1px solid var(--line); background:#fff; }
+
+  /* Method */
+  .quote { color:var(--navy); font-weight:700; font-size:17px; text-align:center; margin:6px 0 20px; }
+  .principles { display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px; margin-bottom:18px; }
+  .prin { border:1px solid var(--line); border-top:4px solid var(--navy); padding:14px 16px; font-size:13px; }
+  .prin b.t { display:block; color:var(--navy); font-size:14.5px; margin-bottom:4px; }
+  .gatebox { border:1px solid var(--line); padding:16px 18px; background:var(--bg); }
+  .gatebox p { font-size:13.5px; margin-bottom:10px; }
+  .fail { border-left:4px solid var(--navy); background:#fff; padding:12px 16px; font-size:13px; margin-top:14px; }
+  .fail b { color:var(--navy); }
+
+  footer { margin:44px 0 0; padding:16px 0 34px; border-top:2px solid var(--navy); font-size:12.5px; color:var(--sub); display:flex; justify-content:space-between; }
+
+  @media (max-width:760px){ .case{flex-direction:column!important;} .case .visual{flex:none;} .principles{grid-template-columns:1fr;} }
+  @media print {
+    .hero { background:var(--navy); -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .case { page-break-inside:avoid; }
+    .principles, .gatebox { page-break-inside:avoid; }
+    a { color:var(--ink); text-decoration:none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero"><div class="wrap">
+  <h1>董定融</h1>
+  <div class="tagline"><b>資深數據／產業分析師</b>｜14 年產官學決策幕僚｜AI 加速的分析工作流——把雜亂、複雜的資訊，收斂成高層能拍板的依據。</div>
+  <div class="pillars">
+    <span class="pill">決策幕僚</span><span class="pill">AI 工作流</span><span class="pill">產業研究</span>
+    <span class="accent">一人 × AI ＝ 小組級產出</span>
+  </div>
+</div></div>
+
+<div class="wrap">
+
+<h2 class="section">案例</h2>
+<div class="section-sub">四個已通過去識別化審查的案例；企業內部案的畫面均為「示意重製版」——從零重建、合成資料。</div>
+
+<div class="case">
+  <div class="visual">
+    <img src="cases/2026-port-call-3d-simulator/assets/overview-pilotage-berthing.png" alt="3D 港區沙盤全景">
+    <div class="cap">引航靠泊階段全景——四大陣營與即時效率對比面板（模擬合成資料）</div>
+  </div>
+  <div class="body">
+    <h3>港口社群系統 3D 互動情境沙盤</h3>
+    <div class="meta">2026｜個人專案｜<a href="cases/2026-port-call-3d-simulator/">案例全文 →</a></div>
+    <div class="rows">
+      <p><span class="lbl">問題</span>「資料一次申報、多方共享」對決策者太抽象——一次靠港牽動 <b>4 大陣營、十餘個單位、數十份單證</b>。</p>
+      <p><span class="lbl">做法</span>3D 互動沙盤＋國際標準錨定（IMO FAL、ISO 28005、DCSA JIT），「傳統 vs 平台」一鍵對比。</p>
+      <p><span class="lbl">結果</span><b>16 份單證 × 5 階段、240 秒</b>完整演出；<b>8 模組</b>資料驅動，新增情境不改程式。</p>
+    </div>
+    <div class="stack"><span>Three.js</span><span>JavaScript</span><span>HTML/CSS</span><span>Puppeteer</span></div>
+  </div>
+</div>
+
+<div class="case">
+  <div class="visual">
+    <img src="cases/2026-ai-intel-writing-pipeline/assets/mock-intel-dashboard.png" alt="情報產線營運儀表板（示意重製）">
+    <div class="cap">產線營運儀表板<span class="mocktag">示意重製版</span>——監控、成本分層、四階段產線與多維審稿</div>
+  </div>
+  <div class="body">
+    <h3>AI 自動化情報監測與寫作系統</h3>
+    <div class="meta">2025–2026（進行中）｜企業內部｜<a href="cases/2026-ai-intel-writing-pipeline/">案例全文 →</a></div>
+    <div class="rows">
+      <p><span class="lbl">問題</span>內部情資庫存取門檻高，分析師在監測廣度與寫作深度間二選一。</p>
+      <p><span class="lbl">做法</span>唯讀留痕查詢＋成本分層 LLM 分類＋多模型分工寫作＋n8n 排程與營運儀表板。</p>
+      <p><span class="lbl">結果</span><b>7×24</b> 監控常態化、研究效率 <b>+300% 以上</b>、<b>每月 2–3 篇</b>深度文章；分析師時間從寫初稿轉移到複審與判斷。</p>
+    </div>
+    <div class="stack"><span>n8n</span><span>Python</span><span>MySQL</span><span>PostgreSQL</span><span>LLM API</span><span>Ghost CMS</span></div>
+  </div>
+</div>
+
+<div class="case">
+  <div class="visual">
+    <img src="cases/2026-treasury-sds-workflow/assets/mock-treasury-wireframe.png" alt="互動原型線框稿（示意重製）">
+    <div class="cap">互動原型線框稿<span class="mocktag">示意重製版</span>——「畫面即規格」：每個欄位掛證據等級徽章</div>
+  </div>
+  <div class="body">
+    <h3>出納資金作業系統——原型驅動需求收斂與 AI 規格書產線</h3>
+    <div class="meta">2025–2026（進行中）｜客戶委託｜<a href="cases/2026-treasury-sds-workflow/">案例全文 →</a></div>
+    <div class="rows">
+      <p><span class="lbl">問題</span>大型機構會計系統更新，需求散落於文件、會議與口述，文字規格往返收斂緩慢。</p>
+      <p><span class="lbl">做法</span>互動原型「畫面即規格」收斂需求與流程優化＋來源分級＋單一事實來源＋多代理 AI 產線。</p>
+      <p><span class="lbl">結果</span>涵蓋<b>七大業務線</b>的設計規格書如質交付，全書術語一致、<b>每條規格可追溯</b>至證據來源。</p>
+    </div>
+    <div class="stack"><span>React</span><span>Python</span><span>Pandoc</span><span>SQLite</span><span>Claude Code</span></div>
+  </div>
+</div>
+
+<div class="case">
+  <div class="visual">
+    <svg class="flow-svg" viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14365d"/></marker></defs>
+      <g font-family="Noto Sans TC,Microsoft JhengHei,sans-serif" font-size="13" text-anchor="middle">
+        <rect x="20" y="30" width="130" height="44" rx="3" fill="#eef2f6" stroke="#14365d"/><text x="85" y="49" fill="#1c2733">展會公開名錄</text><text x="85" y="66" fill="#5a6b7d" font-size="11">數百家 AI 新創</text>
+        <rect x="255" y="30" width="130" height="44" rx="3" fill="#eef2f6" stroke="#14365d"/><text x="320" y="49" fill="#1c2733">名單收斂</text><text x="320" y="66" fill="#5a6b7d" font-size="11">聚類分級×優先序</text>
+        <rect x="490" y="30" width="130" height="44" rx="3" fill="#eef2f6" stroke="#14365d"/><text x="555" y="49" fill="#1c2733">訪談準備摘要</text><text x="555" y="66" fill="#5a6b7d" font-size="11">單頁×洽談重點</text>
+        <rect x="490" y="136" width="130" height="44" rx="3" fill="#14365d"/><text x="555" y="155" fill="#fff">深度訪談</text><text x="555" y="172" fill="#cfe0f0" font-size="11">計畫團隊協同</text>
+        <rect x="255" y="136" width="130" height="44" rx="3" fill="#eef2f6" stroke="#14365d"/><text x="320" y="155" fill="#1c2733">CRM 知識庫</text><text x="320" y="172" fill="#5a6b7d" font-size="11">單位×訪談×媒合</text>
+        <rect x="20" y="136" width="130" height="44" rx="3" fill="#eef2f6" stroke="#14365d"/><text x="85" y="155" fill="#1c2733">主管報表</text><text x="85" y="172" fill="#5a6b7d" font-size="11">增量自動同步</text>
+        <line x1="150" y1="52" x2="253" y2="52" stroke="#14365d" stroke-width="1.5" marker-end="url(#ar)"/>
+        <line x1="385" y1="52" x2="488" y2="52" stroke="#14365d" stroke-width="1.5" marker-end="url(#ar)"/>
+        <line x1="555" y1="74" x2="555" y2="134" stroke="#14365d" stroke-width="1.5" marker-end="url(#ar)"/>
+        <line x1="490" y1="158" x2="387" y2="158" stroke="#14365d" stroke-width="1.5" marker-end="url(#ar)"/>
+        <line x1="255" y1="158" x2="152" y2="158" stroke="#14365d" stroke-width="1.5" marker-end="url(#ar)"/>
+      </g>
+    </svg>
+    <div class="cap">盤點→訪談→媒合的一條龍工作流——資料只維護一份</div>
+  </div>
+  <div class="body">
+    <h3>產業 AI 解決方案供應商盤點與訪談管理工作流</h3>
+    <div class="meta">2025｜客戶委託｜<a href="cases/2025-ai-vendor-scouting-crm/">案例全文 →</a></div>
+    <div class="rows">
+      <p><span class="lbl">問題</span>展會 AI 新創名錄動輒<b>數百家</b>、資訊分散，人工排不出有依據的拜訪優先序。</p>
+      <p><span class="lbl">做法</span>名單收斂 → 公司背景自動彙整 → 聚類分級 → ERD 先行的 CRM 與自動報表；同一條工作流跑過三代 AI 工具，方法不綁定模型。</p>
+      <p><span class="lbl">結果</span><b>單一供應商知識庫</b>貫通盤點、訪談、媒合；前置作業改為<b>自動產出單頁摘要</b>。</p>
+    </div>
+    <div class="stack"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>Notion</span><span>Google Sheets API</span></div>
+  </div>
+</div>
+
+<h2 class="section">工作方法</h2>
+<div class="section-sub">四個案例背後同一套紀律。</div>
+
+<div class="quote">「交付物是策展出來的，不是生成出來的。」</div>
+
+<div class="principles">
+  <div class="prin"><b class="t">事實層</b>每個主張都答得出「你怎麼知道的」：來源分信度登記、可回溯到原始檔；寫不出來源的數字，標待查或刪除。</div>
+  <div class="prin"><b class="t">寫作層</b>講人話：空泛形容詞一律換成數字與場景；每段至少一個具體錨點；念出來像對承辦解釋事情才合格。</div>
+  <div class="prin"><b class="t">品質層</b>不交付未經檢測的內容：交付前過固定自審清單；來源不足的主張改寫或刪除，不硬撐。</div>
+</div>
+
+<div class="gatebox">
+  <p><b style="color:var(--navy)">多階段人審節點的 AI 產線</b>——核心不是「AI 自動化」，而是把人的判斷權固定在產線的節點上：AI 每完成一個階段就停手，經人工審閱、退修或放行才走下一步。</p>
+  <svg class="flow-svg" viewBox="0 0 880 120" xmlns="http://www.w3.org/2000/svg" style="background:#fff">
+    <defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14365d"/></marker></defs>
+    <g font-family="Noto Sans TC,Microsoft JhengHei,sans-serif" font-size="12.5" text-anchor="middle">
+      <rect x="14" y="38" width="96" height="40" rx="3" fill="#eef2f6" stroke="#14365d"/><text x="62" y="62" fill="#1c2733">工作流導航</text>
+      <polygon points="176,38 216,58 176,78 136,58" fill="#14365d"/><text x="176" y="62" fill="#fff" font-size="11">人工核可</text>
+      <rect x="242" y="38" width="96" height="40" rx="3" fill="#eef2f6" stroke="#14365d"/><text x="290" y="56" fill="#1c2733">問題研究</text><text x="290" y="71" fill="#5a6b7d" font-size="10.5">候選方案×取捨</text>
+      <rect x="366" y="38" width="96" height="40" rx="3" fill="#eef2f6" stroke="#14365d"/><text x="414" y="56" fill="#1c2733">章節撰寫</text><text x="414" y="71" fill="#5a6b7d" font-size="10.5">紀律約束</text>
+      <rect x="490" y="38" width="96" height="40" rx="3" fill="#eef2f6" stroke="#14365d"/><text x="538" y="62" fill="#1c2733">自審檢測</text>
+      <polygon points="652,38 692,58 652,78 612,58" fill="#14365d"/><text x="652" y="62" fill="#fff" font-size="11">人工審閱</text>
+      <rect x="718" y="38" width="148" height="40" rx="3" fill="#14365d"/><text x="792" y="56" fill="#fff">中繼檔 → 正式文件</text><text x="792" y="71" fill="#cfe0f0" font-size="10.5">組裝交付</text>
+      <line x1="110" y1="58" x2="134" y2="58" stroke="#14365d" stroke-width="1.5" marker-end="url(#ar2)"/>
+      <line x1="216" y1="58" x2="240" y2="58" stroke="#14365d" stroke-width="1.5" marker-end="url(#ar2)"/>
+      <line x1="338" y1="58" x2="364" y2="58" stroke="#14365d" stroke-width="1.5" marker-end="url(#ar2)"/>
+      <line x1="462" y1="58" x2="488" y2="58" stroke="#14365d" stroke-width="1.5" marker-end="url(#ar2)"/>
+      <line x1="586" y1="58" x2="610" y2="58" stroke="#14365d" stroke-width="1.5" marker-end="url(#ar2)"/>
+      <line x1="692" y1="58" x2="716" y2="58" stroke="#14365d" stroke-width="1.5" marker-end="url(#ar2)"/>
+      <path d="M652,78 L652,102 L414,102 L414,80" fill="none" stroke="#b06a00" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#ar2)"/>
+      <text x="533" y="98" fill="#b06a00" font-size="11">退修</text>
+    </g>
+  </svg>
+  <div class="fail"><b>一次有價值的失敗：</b>更早的版本讓多個 AI 代理共用同一份日誌自由溝通（黑板式協調）——訊息互通首次跑通，但產出品質不達標。教訓：多代理的價值不在讓它們彼此聊天，而在把協調結構化、把人工審閱固定在節點上——這正是現行產線的由來。</div>
+</div>
+
+<footer>
+  <span>samuelwwf@gmail.com</span>
+  <span><a href="print.html">可列印版</a>｜案例均經去識別化審查；企業內部案畫面為示意重製版</span>
+</footer>
+
+</div>
+</body>
+</html>

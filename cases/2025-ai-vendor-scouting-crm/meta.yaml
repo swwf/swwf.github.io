@@ -1,0 +1,14 @@
+title_zh: "產業 AI 解決方案供應商盤點與訪談管理工作流"
+title_en: "AI Solution Vendor Scouting & Interview-Management Workflow"
+period: "2025"
+role: "主責工作流建置（一人設計實作）｜訪談與媒合由計畫團隊協同"
+org_type: "客戶委託"
+sensitivity: "desc-only"
+stack: [Python, pandas, scikit-learn, Notion, Google Sheets API]
+metrics: []
+links:
+  demo: ""
+  repo: ""
+assets: []
+one_liner: "把數百家展會 AI 新創收斂成可拍板的拜訪名單，主責建立盤點→訪談→媒合的 CRM 工作流"
+status: published

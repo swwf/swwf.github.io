@@ -1,0 +1,17 @@
+title_zh: "港口社群系統 3D 互動情境沙盤"
+title_en: "Interactive 3D Port Call Simulation Sandbox"
+period: "2026/06–2026/07"
+role: "獨立設計開發｜內容策展（標準錨定）"
+org_type: "個人"
+sensitivity: "code-public"
+stack: [Three.js, JavaScript, HTML/CSS, Puppeteer]
+metrics: ["16 份單證×5 階段完整靠港流程", "8 模組資料驅動架構（新增情境不改引擎）", "單證與 KPI 全數錨定國際公開標準"]
+links:
+  demo: ""
+  repo: ""
+assets:
+  - "overview-pilotage-berthing.png｜引航靠泊階段全景（四大陣營＋即時效率面板）"
+  - "hub-message-packets.png｜單證封包經資料樞紐分送的飛行動畫"
+  - "document-popup-eta-notice.png｜單證彈窗：依據標準與傳統/平台耗時對比（合成資料）"
+one_liner: "把一次貨櫃船靠港的 16 份單證做成 3D 互動模擬——讓決策者看見資料共享的價值"
+status: published

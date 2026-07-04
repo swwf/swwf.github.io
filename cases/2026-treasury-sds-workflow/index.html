@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>出納資金作業系統——原型驅動需求收斂與 AI 規格書產線｜董定融</title>
+<style>:root{--navy:#14365d;--ink:#1c2733;--sub:#5a6b7d;--line:#dde4ea}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--ink);background:#fff;line-height:1.8}
+.band{background:linear-gradient(135deg,#14365d,#1d4a7d);color:#fff;padding:26px 0}
+.wrap{max-width:860px;margin:0 auto;padding:0 26px}
+.band a{color:#cfe0f0;font-size:13px;text-decoration:none}
+.band h1{font-size:22px;margin-top:6px}
+.band .meta{font-size:13px;opacity:.9;margin-top:4px}
+.onesent{font-size:15.5px;color:var(--navy);font-weight:700;margin:22px 0 4px}
+h2{color:var(--navy);font-size:16.5px;margin:24px 0 8px;padding-bottom:4px;border-bottom:2px solid var(--navy);display:inline-block}
+p,li{font-size:14.5px}
+ul{margin:4px 0 4px 24px}
+li{margin:5px 0}
+code{background:#eef2f6;color:var(--navy);border-radius:3px;padding:0 7px;font-size:12.5px;font-family:Consolas,monospace}
+table{border-collapse:collapse;margin:10px 0;font-size:13.5px}
+th,td{border:1px solid var(--line);padding:6px 14px;text-align:left}
+th{background:#eef2f6;color:var(--navy)}
+figure{margin:14px 0}
+figure img{max-width:100%;border:1px solid var(--line);display:block}
+figcaption{font-size:12.5px;color:var(--sub);margin-top:5px}
+.diagram{border:1px solid var(--line);padding:10px;margin:10px 0;text-align:center}
+.diagram img{max-width:100%}
+.en{font-size:13px;color:var(--sub);font-style:italic;border-top:1px dashed var(--line);margin-top:20px;padding-top:10px}
+footer{margin:30px 0 40px;font-size:12.5px;color:var(--sub)}
+@media print{.band{-webkit-print-color-adjust:exact;print-color-adjust:exact}}</style></head><body>
+<div class="band"><div class="wrap"><a href="../../">← 返回作品集總覽</a><h1>出納資金作業系統——原型驅動需求收斂與 AI 規格書產線</h1>
+<div class="meta">2025–2026（進行中）｜客戶委託｜董定融</div></div></div>
+<div class="wrap">
+<p class="onesent"><b>一句話摘要</b>：以互動原型收斂需求，AI 管線產出正式設計規格書。</p>
+<h2>問題背景</h2>
+<p>一家大型機構進行會計系統更新，其中出納（資金收付）作業橫跨收入、支出、資金調度、投資與保管品等多條業務線。需求散落在需求文件、歷次會議決議與承辦人口述之間，舊系統文件殘缺，若靠傳統文字規格往返，客戶難以想像未來系統的實際樣貌，需求收斂緩慢且容易反覆。</p>
+<h2>我的角色</h2>
+<p>於產業科技智庫的團隊專案中獨立負責出納模組：系統分析、與客戶討論流程優化、介面版面設計、互動原型與設計規格書（SDS）撰寫；訪談安排與整體專案推進由團隊協同進行。</p>
+<h2>做法</h2>
+<ul>
+<li><b>原型先行，畫面即規格</b>——不以文字規格開場，先把每個作業畫面做成可點擊的網頁互動原型，讓客戶「看得到才拍得了板」，把模糊需求連同流程優化與版面配置一次收斂成畫面層級的具體規格。</li>
+<li><b>來源分級制度</b>——每條規格標注證據等級（需求文件明文 → 會議決議 → 客戶提供資料 → 原型畫面 → 分析師建議 → AI 推論），不確定的一律標記待確認、交回客戶決策，絕不替客戶做決定。</li>
+<li><b>結構化單一事實來源</b>——規格內容以結構化文字檔維護，經自動化管線組裝成正式 Word 交付文件；改一處、全書一致。</li>
+<li><b>批次節奏：每階段產出即停手</b>——AI 每完成一段即停，等分析師審閱、退修或放行後才進下一階段；判斷權永遠在人手上，AI 放大的是產能、不是決策。</li>
+<li><b>術語治理</b>——術語決議表與撰寫禁令（不得自造詞、不得沿用舊系統過時用語），確保全書用語與客戶的實際作業慣例一致。</li>
+</ul>
+<h2>成果</h2>
+<ul>
+<li>完成涵蓋收入、支出、資金調度、投資、保管品、查詢報表與系統管理的設計規格書交付。</li>
+<li>互動原型成為需求確認會議的共同討論基準，流程與版面的爭點在畫面上直接定案。</li>
+<li>規格書全書術語一致、每條規格可追溯至證據來源。</li>
+</ul>
+<h2>技術棧</h2>
+<p><code>React</code> <code>Vite</code> <code>Python</code> <code>Pandoc</code> <code>Mermaid</code> <code>SQLite</code> <code>Claude Code</code></p>
+<h2>架構圖</h2>
+<div class="diagram"><img src="diagram.png" alt="架構圖"></div>
+<h2>畫面</h2>
+<figure><img src="assets/mock-treasury-wireframe.png" alt="互動原型 wireframe（示意重製）">
+<figcaption>圖：互動原型線框稿（示意重製版・通用欄位重繪）——「畫面即規格」：每個欄位掛證據等級徽章，不確定項一律交回客戶決策。</figcaption></figure>
+<p class="en">EN: Systems analysis for the treasury module of a large-scale accounting system modernization — converging scattered requirements, process optimization and screen design through an interactive prototype, then producing the formal design specification via a structured single-source pipeline with multi-agent AI collaboration.</p>
+<footer>samuelwwf@gmail.com｜案例經去識別化審查；畫面為示意重製版（合成資料）</footer>
+</div></body></html>

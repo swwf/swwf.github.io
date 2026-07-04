@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>港口社群系統 3D 互動情境沙盤｜董定融</title>
+<style>:root{--navy:#14365d;--ink:#1c2733;--sub:#5a6b7d;--line:#dde4ea}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--ink);background:#fff;line-height:1.8}
+.band{background:linear-gradient(135deg,#14365d,#1d4a7d);color:#fff;padding:26px 0}
+.wrap{max-width:860px;margin:0 auto;padding:0 26px}
+.band a{color:#cfe0f0;font-size:13px;text-decoration:none}
+.band h1{font-size:22px;margin-top:6px}
+.band .meta{font-size:13px;opacity:.9;margin-top:4px}
+.onesent{font-size:15.5px;color:var(--navy);font-weight:700;margin:22px 0 4px}
+h2{color:var(--navy);font-size:16.5px;margin:24px 0 8px;padding-bottom:4px;border-bottom:2px solid var(--navy);display:inline-block}
+p,li{font-size:14.5px}
+ul{margin:4px 0 4px 24px}
+li{margin:5px 0}
+code{background:#eef2f6;color:var(--navy);border-radius:3px;padding:0 7px;font-size:12.5px;font-family:Consolas,monospace}
+table{border-collapse:collapse;margin:10px 0;font-size:13.5px}
+th,td{border:1px solid var(--line);padding:6px 14px;text-align:left}
+th{background:#eef2f6;color:var(--navy)}
+figure{margin:14px 0}
+figure img{max-width:100%;border:1px solid var(--line);display:block}
+figcaption{font-size:12.5px;color:var(--sub);margin-top:5px}
+.diagram{border:1px solid var(--line);padding:10px;margin:10px 0;text-align:center}
+.diagram img{max-width:100%}
+.en{font-size:13px;color:var(--sub);font-style:italic;border-top:1px dashed var(--line);margin-top:20px;padding-top:10px}
+footer{margin:30px 0 40px;font-size:12.5px;color:var(--sub)}
+@media print{.band{-webkit-print-color-adjust:exact;print-color-adjust:exact}}</style></head><body>
+<div class="band"><div class="wrap"><a href="../../">← 返回作品集總覽</a><h1>港口社群系統 3D 互動情境沙盤</h1>
+<div class="meta">2026/06–2026/07｜個人｜董定融</div></div></div>
+<div class="wrap">
+<p class="onesent"><b>一句話摘要</b>：把一次貨櫃船進出港的單證流動做成 3D 互動模擬，讓決策者「看見」資料共享的價值。</p>
+<h2>問題背景</h2>
+<p>港口社群系統（Port Community System）的核心價值——「資料一次申報、多方共享」——對非技術背景的決策者非常抽象：一次靠港牽動船方、港埠、政府監理、陸側物流四大陣營、十餘個單位與數十份單證，用簡報或文字很難讓人直觀感受「紙本電話往返」與「平台化資料交換」的差距。</p>
+<h2>我的角色</h2>
+<p>獨立完成——從先行研究、內容設計（單證、流程、KPI 的標準錨定）到 3D 程式實作（AI 輔助開發），一人包辦分析師與開發者兩個角色。</p>
+<h2>做法</h2>
+<ul>
+<li><b>先做定位決策，再動手</b>：掃描國際案例後，把目標定在「情境沙盤」（溝通與說服），不做接真實資料的數位孿生——後者成本高、已有大港在做，且與「讓人看懂」的目的不符。</li>
+<li><b>可信度是設計出來的</b>：<b>16 份單證</b>逐一標註依據的國際標準（IMO FAL 1–7、ISO 28005、DCSA Just-in-Time Port Call），效率對比指標錨定 World Bank CPPI 與 UNCTAD 公開統計的定義——畫面上每個元素都可追溯到公開來源。</li>
+<li><b>把 38 小時壓成 4 分鐘的敘事</b>（耗時為情境設定值，非任何實際港口的實績）：五階段配自動運鏡與旁白字卡；「傳統 vs 平台」一鍵切換，同一份單證立刻對比兩種流程。</li>
+<li><b>資料與引擎分離</b>：零建置、雙擊即開的網頁，拆成 <b>8 個模組</b>，內容集中在單一資料檔——新增情境線不必動引擎，內容可由分析師自行維護，並以 headless 瀏覽器腳本自動驗證渲染。</li>
+</ul>
+<h2>成果</h2>
+<ul>
+<li>可直接開啟的互動沙盤：<b>4 大陣營、15 個單位節點、16 份單證、5 階段、240 秒</b>完整演出，支援自由視角與情境線切換。</li>
+<li>「標準對映層」讓單證與 KPI 皆可在彈窗中追溯國際標準出處，展示經得起專業聽眾追問。</li>
+<li>多情境線骨架已就位，後續增加船型、港口、異常情境皆為「填資料」而非「改程式」。</li>
+</ul>
+<h2>技術棧</h2>
+<p><code>Three.js</code> <code>JavaScript</code> <code>HTML/CSS</code> <code>Puppeteer</code> <code>AI 輔助開發</code></p>
+<h2>架構圖</h2>
+<div class="diagram"><img src="diagram.png" alt="架構圖"></div>
+<h2>畫面</h2>
+<figure><img src="assets/overview-pilotage-berthing.png" alt="引航靠泊階段全景">
+<figcaption>圖：四大陣營與港區全景——一眼看見一次靠港牽動多少單位，右側為即時效率對比面板。</figcaption></figure>
+<figure><img src="assets/hub-message-packets.png" alt="資料樞紐封包飛行">
+<figcaption>圖：單證以封包動畫經資料樞紐分送各接收方——「一次申報、多方共享」成為看得見的流動。</figcaption></figure>
+<figure><img src="assets/document-popup-eta-notice.png" alt="單證彈窗與標準出處">
+<figcaption>圖：點開任一單證即顯示依據標準與傳統／平台耗時對比（畫面資料皆為模擬合成值）。</figcaption></figure>
+<p class="en">EN: An interactive 3D port-call simulation that turns 16 standards-anchored shipping documents into a 4-minute visual narrative, letting decision-makers see the value of port data sharing.</p>
+<footer>samuelwwf@gmail.com｜案例經去識別化審查</footer>
+</div></body></html>

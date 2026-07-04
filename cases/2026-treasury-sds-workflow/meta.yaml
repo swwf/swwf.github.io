@@ -1,0 +1,15 @@
+title_zh: "出納資金作業系統——原型驅動需求收斂與 AI 規格書產線"
+title_en: "Treasury Operations Module: Prototype-Driven Requirements Convergence and an AI-Accelerated Design-Spec Pipeline"
+period: "2025–2026（進行中）"
+role: "系統分析｜團隊專案中獨立負責出納模組（流程優化＋版面設計＋原型＋SDS）"
+org_type: "客戶委託"
+sensitivity: "desc-only"
+stack: [React, Vite, Python, Pandoc, Mermaid, SQLite, Claude Code]
+metrics: []
+links:
+  demo: ""
+  repo: ""
+assets:
+  - "mock-treasury-wireframe.png｜互動原型線框稿（示意重製版・通用欄位重繪）"
+one_liner: "以互動原型收斂大型會計系統出納模組需求，並以多代理 AI 管線產出正式設計規格書"
+status: published

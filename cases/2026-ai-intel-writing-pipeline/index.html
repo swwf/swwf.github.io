@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>AI 自動化情報監測與寫作系統｜董定融</title>
+<style>:root{--navy:#14365d;--ink:#1c2733;--sub:#5a6b7d;--line:#dde4ea}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--ink);background:#fff;line-height:1.8}
+.band{background:linear-gradient(135deg,#14365d,#1d4a7d);color:#fff;padding:26px 0}
+.wrap{max-width:860px;margin:0 auto;padding:0 26px}
+.band a{color:#cfe0f0;font-size:13px;text-decoration:none}
+.band h1{font-size:22px;margin-top:6px}
+.band .meta{font-size:13px;opacity:.9;margin-top:4px}
+.onesent{font-size:15.5px;color:var(--navy);font-weight:700;margin:22px 0 4px}
+h2{color:var(--navy);font-size:16.5px;margin:24px 0 8px;padding-bottom:4px;border-bottom:2px solid var(--navy);display:inline-block}
+p,li{font-size:14.5px}
+ul{margin:4px 0 4px 24px}
+li{margin:5px 0}
+code{background:#eef2f6;color:var(--navy);border-radius:3px;padding:0 7px;font-size:12.5px;font-family:Consolas,monospace}
+table{border-collapse:collapse;margin:10px 0;font-size:13.5px}
+th,td{border:1px solid var(--line);padding:6px 14px;text-align:left}
+th{background:#eef2f6;color:var(--navy)}
+figure{margin:14px 0}
+figure img{max-width:100%;border:1px solid var(--line);display:block}
+figcaption{font-size:12.5px;color:var(--sub);margin-top:5px}
+.diagram{border:1px solid var(--line);padding:10px;margin:10px 0;text-align:center}
+.diagram img{max-width:100%}
+.en{font-size:13px;color:var(--sub);font-style:italic;border-top:1px dashed var(--line);margin-top:20px;padding-top:10px}
+footer{margin:30px 0 40px;font-size:12.5px;color:var(--sub)}
+@media print{.band{-webkit-print-color-adjust:exact;print-color-adjust:exact}}</style></head><body>
+<div class="band"><div class="wrap"><a href="../../">← 返回作品集總覽</a><h1>AI 自動化情報監測與寫作系統</h1>
+<div class="meta">2025–2026（進行中）｜企業內部｜董定融</div></div></div>
+<div class="wrap">
+<p class="onesent"><b>一句話摘要</b>：把沉睡的內部新聞情資庫，變成 7×24 監測與深度文章的自動化產線。</p>
+<h2>問題背景</h2>
+<p>產業科技智庫多年累積了大量經 AI 前處理的新聞情資（含摘要、實體抽取與環境掃描分類），存放於內部資料庫。但存取門檻高（需手寫 SQL）、從查資料到成稿的流程斷裂，龐大情資只能被動查詢、無法主動支撐深度產出——分析師被迫在「監測廣度」與「寫作深度」之間二選一。</p>
+<h2>我的角色</h2>
+<p>獨立規劃與建置整條產線供團隊使用：資料庫唯讀介面、查詢留痕系統、AI 分類策略、多模型寫作流程，到 n8n 自動化電子報與監控儀表板。</p>
+<h2>做法</h2>
+<ul>
+<li><b>唯讀優先、查詢留痕</b>：以唯讀帳號搭配可重複使用的查詢模組取代臨時 SQL，每次查詢自動記錄——AI 可以直接取數，但永遠改不了資料，歷史查詢也能追溯重用。</li>
+<li><b>成本分層的分類策略</b>：先用關鍵字免費預篩，判斷不了的才交給小型 LLM，把每日分類成本鎖在固定預算內——好的判斷不需要最貴的模型。</li>
+<li><b>多模型分工寫作</b>：單一模型難以兼顧結構與深度，因此拆成三段——由庫內素材產出結構化草稿、由外部深度研究補統計與案例、再由整合器套用固定文章格式收斂成稿。</li>
+<li><b>文件處理原則先於工具</b>：寫作規範明文化——每個數字都答得出「你怎麼知道的」（可追溯到來源）、禁空泛形容（一律換成數字與場景）、交付前過固定自審清單；配合多維審稿代理與退修迴圈，品質控管不靠人工逐篇盯。</li>
+<li><b>n8n 排程把監測變成常態</b>：選題、產稿、審稿、寄送全部進自動化工作流，並以資料庫日誌與即時儀表板追蹤每期成本與成效。</li>
+</ul>
+<h2>成果</h2>
+<ul>
+<li><b>7×24</b> 情資監控常態化，研究效率提升 <b>300% 以上</b>。</li>
+<li>穩定支援<b>每月 2–3 篇</b>深度文章產出。</li>
+<li>分析師的時間從初稿撰寫轉移到複審與調整——工作重心由產出移往判斷。</li>
+</ul>
+<h2>技術棧</h2>
+<p><code>n8n</code> <code>Python</code> <code>MySQL</code> <code>PostgreSQL</code> <code>LLM API</code> <code>Ghost CMS</code> <code>MkDocs</code></p>
+<h2>架構圖</h2>
+<div class="diagram"><img src="diagram.png" alt="架構圖"></div>
+<h2>畫面</h2>
+<figure><img src="assets/mock-intel-dashboard.png" alt="產線營運儀表板（示意重製）">
+<figcaption>圖：產線營運儀表板（示意重製版・數據為展示值）——監控狀態、分類成本分層、四階段產線與多維審稿一眼掌握。</figcaption></figure>
+<figure><img src="assets/mock-intel-logchart.png" alt="產線運行紀錄分析（示意）">
+<figcaption>圖：由運行 log 蒸餾的營運分析（展示值重繪）——八成分類量由零成本預篩層吸收、單篇成本隨退修迴圈收斂。</figcaption></figure>
+<h2>關鍵數據</h2>
+<table>
+<tr><th>指標</th><th>之前</th><th>之後</th></tr>
+<tr><td>情資監測</td><td>人工不定期查詢</td><td><b>7×24</b> 自動監控</td></tr>
+<tr><td>研究效率</td><td>基準</td><td><b>提升 300% 以上</b></td></tr>
+<tr><td>深度文章產出</td><td>不穩定</td><td><b>每月 2–3 篇</b></td></tr>
+</table>
+<p class="en">EN: An AI-assisted intelligence-to-publication pipeline built on an internal news corpus — automated monitoring, tiered LLM classification, and multi-model drafting that lifted research efficiency by 300%+ and sustains 2–3 in-depth articles per month.</p>
+<footer>samuelwwf@gmail.com｜案例經去識別化審查；畫面為示意重製版（合成資料）</footer>
+</div></body></html>

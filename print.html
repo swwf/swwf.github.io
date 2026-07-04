@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>董定融｜資深數據／產業分析師</title>
+<style>
+  :root { --navy:#14365d; --ink:#1c2733; --sub:#5a6b7d; --line:#dde4ea; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif; color:var(--ink); background:#fff; line-height:1.7; }
+  .page { max-width:960px; margin:0 auto; padding:0 26px 48px; }
+
+  header.hero { border-bottom:4px solid var(--navy); padding:40px 0 22px; margin-bottom:26px; }
+  .hero h1 { font-size:25px; color:var(--navy); font-weight:700; letter-spacing:.5px; }
+  .hero .tagline { font-size:14.5px; color:var(--sub); margin-top:7px; }
+  .hero .pillars { margin-top:12px; }
+  .pill { display:inline-block; border:1px solid var(--navy); color:var(--navy); border-radius:3px; font-size:12px; padding:1px 9px; margin-right:8px; }
+
+  h2.section { color:var(--navy); font-size:17px; margin:26px 0 14px; padding-bottom:5px; border-bottom:2px solid var(--navy); }
+
+  .card { border:1px solid var(--line); border-left:4px solid var(--navy); padding:15px 18px 12px; margin-bottom:14px; }
+  .card h3 { color:var(--navy); font-size:15.5px; }
+  .card .meta { font-size:12px; color:var(--sub); margin:1px 0 8px; }
+  .card .rows p { font-size:13.5px; margin:3px 0; padding-left:50px; text-indent:-50px; }
+  .card .lbl { display:inline-block; width:42px; text-indent:0; color:var(--navy); font-weight:700; font-size:12px; margin-right:8px; }
+  .stack { margin-top:8px; }
+  .stack span { display:inline-block; background:#eef2f6; color:var(--navy); border-radius:3px; font-size:11.5px; padding:0 7px; margin:2px 4px 0 0; font-family:Consolas,monospace; }
+
+  .method { border:1px solid var(--line); padding:15px 18px; font-size:13.5px; }
+  .method .quote { color:var(--navy); font-weight:700; font-size:14.5px; margin-bottom:8px; }
+  .method p { margin:4px 0; }
+  .method b.k { color:var(--navy); }
+
+  footer { margin-top:26px; padding-top:12px; border-top:1px solid var(--line); font-size:12.5px; color:var(--sub); display:flex; justify-content:space-between; }
+
+  @media print {
+    body { font-size:12px; }
+    .page { max-width:100%; padding:0 8mm; }
+    header.hero { padding:8mm 0 4mm; }
+    .card { page-break-inside:avoid; margin-bottom:8px; padding:8px 12px 6px; }
+    .method { page-break-inside:avoid; }
+    a { color:var(--ink); text-decoration:none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="hero">
+  <h1>董定融｜資深數據／產業分析師</h1>
+  <div class="tagline">14 年產官學決策幕僚｜AI 加速的分析工作流——把雜亂、複雜的資訊，收斂成高層能拍板的依據。</div>
+  <div class="pillars"><span class="pill">決策幕僚</span><span class="pill">AI 工作流</span><span class="pill">產業研究</span></div>
+</header>
+
+<h2 class="section">案例</h2>
+
+<div class="card">
+  <h3>港口社群系統 3D 互動情境沙盤</h3>
+  <div class="meta">2026｜個人專案｜<a href="cases/2026-port-call-3d-simulator/case.md">案例全文與畫面 →</a></div>
+  <div class="rows">
+    <p><span class="lbl">問題</span>「資料一次申報、多方共享」對決策者太抽象——一次靠港牽動 <b>4 大陣營、十餘個單位、數十份單證</b>。</p>
+    <p><span class="lbl">做法</span>3D 互動沙盤＋國際標準錨定（IMO FAL、ISO 28005、DCSA JIT），「傳統 vs 平台」一鍵對比。</p>
+    <p><span class="lbl">結果</span><b>16 份單證 × 5 階段、240 秒</b>完整演出；<b>8 模組</b>資料驅動，新增情境不改程式。</p>
+  </div>
+  <div class="stack"><span>Three.js</span><span>JavaScript</span><span>HTML/CSS</span><span>Puppeteer</span></div>
+</div>
+
+<div class="card">
+  <h3>AI 自動化情報監測與寫作系統</h3>
+  <div class="meta">2025–2026（進行中）｜企業內部｜<a href="cases/2026-ai-intel-writing-pipeline/case.md">案例全文與畫面 →</a></div>
+  <div class="rows">
+    <p><span class="lbl">問題</span>內部情資庫存取門檻高，分析師在監測廣度與寫作深度間二選一。</p>
+    <p><span class="lbl">做法</span>唯讀留痕查詢＋成本分層 LLM 分類＋多模型分工寫作＋n8n 排程與營運儀表板。</p>
+    <p><span class="lbl">結果</span><b>7×24</b> 監控常態化、研究效率 <b>+300% 以上</b>、<b>每月 2–3 篇</b>深度文章。</p>
+  </div>
+  <div class="stack"><span>n8n</span><span>Python</span><span>MySQL</span><span>PostgreSQL</span><span>LLM API</span><span>Ghost CMS</span></div>
+</div>
+
+<div class="card">
+  <h3>出納資金作業系統——原型驅動需求收斂與 AI 規格書產線</h3>
+  <div class="meta">2025–2026（進行中）｜客戶委託｜<a href="cases/2026-treasury-sds-workflow/case.md">案例全文與畫面 →</a></div>
+  <div class="rows">
+    <p><span class="lbl">問題</span>大型機構會計系統更新，需求散落於文件、會議與口述，文字規格往返收斂緩慢。</p>
+    <p><span class="lbl">做法</span>互動原型「畫面即規格」收斂需求與流程優化＋來源分級＋單一事實來源＋多代理 AI 產線。</p>
+    <p><span class="lbl">結果</span>涵蓋<b>七大業務線</b>的設計規格書如質交付，全書術語一致、<b>每條規格可追溯</b>至證據來源。</p>
+  </div>
+  <div class="stack"><span>React</span><span>Python</span><span>Pandoc</span><span>SQLite</span><span>Claude Code</span></div>
+</div>
+
+<div class="card">
+  <h3>產業 AI 解決方案供應商盤點與訪談管理工作流</h3>
+  <div class="meta">2025｜客戶委託｜<a href="cases/2025-ai-vendor-scouting-crm/case.md">案例全文 →</a></div>
+  <div class="rows">
+    <p><span class="lbl">問題</span>展會 AI 新創名錄動輒<b>數百家</b>、資訊分散，人工排不出有依據的拜訪優先序。</p>
+    <p><span class="lbl">做法</span>名單收斂 → 公司背景自動彙整 → 聚類分級 → ERD 先行的 CRM 與自動報表。</p>
+    <p><span class="lbl">結果</span><b>單一供應商知識庫</b>貫通盤點、訪談、媒合；前置作業改為<b>自動產出單頁摘要</b>。</p>
+  </div>
+  <div class="stack"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>Notion</span><span>Google Sheets API</span></div>
+</div>
+
+<h2 class="section">工作方法</h2>
+
+<div class="method">
+  <div class="quote">「交付物是策展出來的，不是生成出來的。」</div>
+  <p><b class="k">事實層</b>——每個主張都答得出「你怎麼知道的」：來源分信度登記、可回溯到原始檔；寫不出來源的數字，標待查或刪除。</p>
+  <p><b class="k">寫作層</b>——講人話：空泛形容詞一律換成數字與場景，每段至少一個具體錨點。</p>
+  <p><b class="k">品質層</b>——不交付未經檢測的內容：交付前過固定自審清單，來源不足的主張改寫或刪除。</p>
+  <p><b class="k">人審節點</b>——AI 每完成一個階段就停手，經人工審閱、退修或放行才走下一步；判斷權永遠在人手上，AI 放大的是產能、不是決策。</p>
+</div>
+
+<footer>
+  <span>samuelwwf@gmail.com</span>
+  <span>案例均經去識別化審查；詳情見各案例全文</span>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+title_zh: "AI 自動化情報監測與寫作系統"
+title_en: "AI-Powered Intelligence Monitoring and Writing Pipeline"
+period: "2025–2026（進行中）"
+role: "獨立規劃與建置（供團隊使用）｜系統規劃與建置"
+org_type: "企業內部"
+sensitivity: "desc-only"
+stack: [n8n, Python, MySQL, PostgreSQL, LLM API, Ghost CMS, MkDocs]
+metrics: ["7×24 情資監控", "研究效率 +300% 以上", "每月 2–3 篇深度產出"]
+links:
+  demo: ""
+  repo: ""
+assets:
+  - "mock-intel-dashboard.png｜產線營運儀表板（示意重製版・展示值）"
+  - "mock-intel-logchart.png｜運行 log 營運分析（展示值重繪）"
+one_liner: "把內部新聞情資庫接上 AI 工作流：7×24 監控、研究效率提升 300% 以上，穩定產出每月 2–3 篇深度文章"
+status: published
